@@ -1,16 +1,17 @@
-import { Geist, Geist_Mono, IBM_Plex_Sans, Space_Grotesk } from "next/font/google"
-
+import { IBM_Plex_Sans, Space_Grotesk } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils"
 
-const spaceGroteskHeading = Space_Grotesk({subsets:['latin'],variable:'--font-heading'});
-
-const ibmPlexSans = IBM_Plex_Sans({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-heading",
+})
+
+const ibmPlexSans = IBM_Plex_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
 })
 
 export default function RootLayout({
@@ -22,7 +23,11 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", ibmPlexSans.variable, spaceGroteskHeading.variable)}
+      className={cn(
+        "scroll-smooth antialiased",
+        spaceGrotesk.variable,
+        ibmPlexSans.variable
+      )}
     >
       <body>
         <ThemeProvider>{children}</ThemeProvider>
