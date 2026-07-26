@@ -34,11 +34,11 @@ export function Navbar() {
   const [open, setOpen] = React.useState(false)
 
   return (
-    <header className="bg-porcelain px-4 md:px-16 py-4 dark:bg-navy-azul shadow-sm">
-      <div className="flex items-center justify-between">
+    <header className="sticky top-0 z-50 h-(--header-height) bg-porcelain px-4 shadow-sm md:px-16 dark:bg-navy-azul">
+      <div className="flex h-full items-center justify-between">
         <div>
           <p className="text-base font-bold text-navy-azul uppercase dark:text-white">
-            The nordic loft
+            The Nordic loft
           </p>
         </div>
 
@@ -56,7 +56,7 @@ export function Navbar() {
         </Button>
 
         <div className="hidden md:flex md:items-center md:gap-6">
-          <div className="flex gap-2 first:text-charcoal">
+          <div className="flex gap-2 first:text-red-700">
             {links.map((link, idx) => (
               <a
                 key={idx}
@@ -74,8 +74,10 @@ export function Navbar() {
 
       <div
         className={cn(
-          "grid transition-all duration-300 ease-in-out md:hidden",
-          open ? "mt-4 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+          "absolute inset-x-0 top-full grid overflow-hidden bg-porcelain px-4 shadow-sm transition-all duration-300 ease-in-out md:hidden dark:bg-navy-azul",
+          open
+            ? "grid-rows-[1fr] py-4 opacity-100"
+            : "grid-rows-[0fr] py-0 opacity-0"
         )}
       >
         <div className="flex flex-col gap-2 overflow-hidden">

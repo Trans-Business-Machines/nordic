@@ -1,4 +1,4 @@
-import { IBM_Plex_Sans, Space_Grotesk } from "next/font/google"
+import { IBM_Plex_Sans, Space_Grotesk, Inter } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils"
@@ -14,6 +14,11 @@ const ibmPlexSans = IBM_Plex_Sans({
   variable: "--font-sans",
 })
 
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+})
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -26,7 +31,8 @@ export default function RootLayout({
       className={cn(
         "scroll-smooth antialiased",
         spaceGrotesk.variable,
-        ibmPlexSans.variable
+        ibmPlexSans.variable,
+        inter.variable
       )}
     >
       <body>

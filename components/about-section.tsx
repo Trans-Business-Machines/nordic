@@ -1,0 +1,80 @@
+import { Pill } from "@/components/pill"
+import {
+  Utensils,
+  Dumbbell,
+  SquareParking,
+  BrushCleaning,
+  WashingMachine,
+} from "lucide-react"
+import { UnitCarouselImages } from "@/components/unit-carousel"
+import type { PillProps } from "@/lib/types"
+
+const amenities: PillProps[] = [
+  {
+    icon: Utensils,
+    label: "Restaurant",
+  },
+  {
+    icon: Dumbbell,
+    label: "Gym",
+  },
+  {
+    icon: SquareParking,
+    label: "Parking",
+  },
+  {
+    icon: BrushCleaning,
+    label: "House Keeping",
+  },
+  {
+    icon: WashingMachine,
+    label: "Laundry",
+  },
+]
+
+export function AboutSection() {
+  return (
+    <section
+      id="about"
+      className="grid gap-10 bg-porcelain px-4 py-20 md:grid-cols-2 md:px-16 dark:bg-navy-azul"
+    >
+      {/*About section*/}
+      <div>
+        <p className="mb-6 font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
+          overview
+        </p>
+
+        <article className="mb-12 space-y-6">
+          <h3 className="text-xl font-bold text-charcoal dark:text-white">
+            Modern Living at Karen Rd
+          </h3>
+
+          <p className="w-4/5 max-w-md text-base text-charcoal-light dark:text-white">
+            The Nordic Loft Apartments are located at Karen Rd. Our residence
+            offers a blend of luxury and comfort with fully furnished apartments
+            designed for the modern professional.
+          </p>
+        </article>
+
+        <article>
+          <p className="mb-6 tracking-wide text-charcoal uppercase dark:text-white">
+            Included amenities
+          </p>
+
+          <div className="grid w-9/12 grid-cols-3 gap-x-2 gap-y-4">
+            {amenities.map((amenity, idx) => (
+              <Pill key={idx} icon={amenity.icon} label={amenity.label} />
+            ))}
+          </div>
+
+          <p className="mt-7 border-l-2 border-[#546E7A] bg-charcoal/10 py-1.5 pl-4 text-sm text-charcoal-light italic">
+            All apartments are premium furnished units.
+          </p>
+        </article>
+      </div>
+
+      {/*Carousel Images goes here*/}
+      <UnitCarouselImages />
+    </section>
+  )
+}
