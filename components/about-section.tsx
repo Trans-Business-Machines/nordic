@@ -67,7 +67,7 @@ export function AboutSection() {
             ))}
           </div>
 
-          <p className="mt-7 border-l-2 border-[#546E7A] bg-charcoal/10 py-1.5 pl-4 text-sm text-charcoal-light italic">
+          <p className="mt-7 border-l-2 border-[#546E7A] bg-charcoal/10 py-1.5 pl-4 text-sm text-charcoal-light italic dark:text-porcelain/80">
             All apartments are premium furnished units.
           </p>
         </article>
