@@ -1,8 +1,7 @@
 export function Footer() {
   return (
-    <footer className="flex flex-col gap-18 md:gap-22 bg-navy-azul px-4 md:px-16 py-10 md:py-20 text-white">
-
-      <div className="flex flex-col md:flex-row gap-6 md:gap-0 md:justify-between">
+    <footer className="flex flex-col gap-18 border-t border-transparent bg-navy-azul px-4 py-10 text-white md:gap-22 md:px-16 md:py-20 dark:border-white/40 dark:bg-[#05080b]">
+      <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-0">
         <article className="space-y-6">
           <p className="text-lg font-bold text-white uppercase">
             The nordic loft
@@ -14,7 +13,7 @@ export function Footer() {
           </p>
         </article>
 
-        <article className="flex flex-col gap-4 md:gap-0 md:flex-row  md:w-1/5 md:justify-between">
+        <article className="flex flex-col gap-4 md:w-1/5 md:flex-row md:justify-between md:gap-0">
           <div>
             <p className="text-base font-bold tracking-wide text-white uppercase">
               Links
@@ -68,8 +67,6 @@ export function Footer() {
           &nbsp;ALL RIGHTS RESERVED.
         </small>
       </div>
-
     </footer>
   )
 }
-

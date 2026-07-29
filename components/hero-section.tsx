@@ -17,7 +17,7 @@ export function HeroSection() {
         </h1>
 
         <div className="flex flex-col gap-2">
-          <p className="max-w-md text-base text-white">
+          <p className="w-4/5 max-w-md text-base text-white">
             Experience modern Scandinavian living in the heart of the city.
             Discover bold design, bright spaces, and a lifestyle that feels like
             home.

@@ -61,7 +61,7 @@ export function AboutSection() {
             Included amenities
           </p>
 
-          <div className="grid w-9/12 grid-cols-3 gap-x-2 gap-y-4">
+          <div className="grid md:w-9/12 grid-cols-2 gap-x-2 gap-y-4">
             {amenities.map((amenity, idx) => (
               <Pill key={idx} icon={amenity.icon} label={amenity.label} />
             ))}
