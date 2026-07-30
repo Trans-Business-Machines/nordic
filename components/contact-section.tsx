@@ -6,12 +6,14 @@ const agents: AgentType[] = [
     name: "Esther Wanjiru",
     email: "esthershiro97@gmail.com",
     phone: "+254 794 905 967",
+    imageURL: undefined,
   },
 
   {
     name: "Mary Mukabi",
     email: "mary.mukabi2014@gmail.com",
     phone: "+254 711 810 573",
+    imageURL: undefined,
   },
 ]
 
@@ -22,7 +24,7 @@ export function ContactSection() {
       className="space-y-18 bg-porcelain px-4 py-20 md:px-16 dark:bg-navy-azul"
     >
       <div className="text-center">
-        <h3 className="text-xl font-semibold text-charcoal dark:text-white mb-2">
+        <h3 className="mb-2 text-xl font-semibold text-charcoal dark:text-white">
           Talk to our Leasing Experts
         </h3>
         <p className="text-sm text-charcoal-light dark:text-porcelain">

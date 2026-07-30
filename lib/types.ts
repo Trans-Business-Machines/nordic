@@ -1,5 +1,3 @@
-
-
 export interface PillProps {
     label: string
     icon: React.ComponentType<{ className?: string }>
@@ -49,8 +47,8 @@ export interface Unit {
 
 
 export interface AgentType {
-  name: string
-  phone: string
-  email: string
-  imageURl?: string
+    name: string
+    phone: string
+    email: string
+    imageURL: string | undefined
 }

@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card"
-import { Avatar, AvatarFallback } from "@/components/ui/avatar"
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar"
 import { Mail, Phone } from "lucide-react"
 import { getInitials } from "@/lib/utils"
 import type { AgentType } from "@/lib/types"
@@ -9,6 +9,7 @@ export function AgentCard({ agent }: { agent: AgentType }) {
     <Card className="rounded-md border-carbon/40 bg-[#fdfdfd] shadow-md dark:bg-carbon/70">
       <CardContent className="flex items-center gap-6">
         <Avatar size="lg">
+          {<AvatarImage src={agent.imageURL}/>}
           <AvatarFallback className="text-carbon dark:text-white">
             {getInitials(agent.name)}
           </AvatarFallback>
@@ -22,7 +23,7 @@ export function AgentCard({ agent }: { agent: AgentType }) {
           <div className="space-x-3">
             <div className="flex items-center gap-4">
               <Mail className="size-4 font-bold text-charcoal-light dark:text-white" />
-              <span className="text-sm text-charcoal-light capitalize dark:text-white">
+              <span className="text-sm text-charcoal-light dark:text-white">
                 {agent.email}
               </span>
             </div>
