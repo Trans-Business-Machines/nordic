@@ -59,7 +59,6 @@ export function calculateTotalWithVAT(amount: number): number {
 
 //  Get name intials
 export function getInitials(name: string) {
-  const parts = name.split(" ") // ["Mary" , "Jane"]
-  const intials = parts[0].charAt(0).toUpperCase() + parts[1].charAt(0).toUpperCase()
+  const intials = name.charAt(0).toUpperCase()
   return intials
 }
