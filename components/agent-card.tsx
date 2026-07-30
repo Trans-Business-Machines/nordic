@@ -23,14 +23,14 @@ export function AgentCard({ agent }: { agent: AgentType }) {
           <div className="space-x-3">
             <div className="flex items-center gap-4">
               <Mail className="size-4 font-bold text-charcoal-light dark:text-white" />
-              <span className="text-sm text-charcoal-light dark:text-white">
+              <span className="text-md text-charcoal-light dark:text-white">
                 {agent.email}
               </span>
             </div>
 
             <div className="flex items-center gap-4">
               <Phone className="size-4 font-bold text-charcoal-light dark:text-white" />
-              <span className="text-sm text-charcoal-light capitalize dark:text-white">
+              <span className="text-md text-charcoal-light capitalize dark:text-white">
                 {agent.phone}
               </span>
             </div>

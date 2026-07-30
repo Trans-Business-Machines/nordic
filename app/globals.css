@@ -186,6 +186,12 @@
   h4 {
     @apply font-heading tracking-tight leading-none;
   }
+
+
+  section[id],
+  footer {
+    scroll-margin-top: var(--header-height);
+  }
 }
 
 @keyframes shimmer {

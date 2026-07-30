@@ -40,8 +40,8 @@ export function HeroBackground() {
           src={videoUrl}
           poster={FALLBACK_IMAGE}
           autoPlay
-          muted
           loop
+          muted={true}
           playsInline
           onError={() => setVideoFailed(true)}
         />

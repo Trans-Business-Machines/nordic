@@ -1,15 +1,13 @@
 "use client"
 
-import * as React from "react"
+import { useState } from "react"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ThemeToggler } from "@/components/theme-toggler"
 import { cn } from "@/lib/utils"
+import { useActiveSection } from "@/hooks/useActiveSection"
+import type { NavItem } from "@/lib/types"
 
-interface NavItem {
-  href: string
-  label: string
-}
 
 const links: NavItem[] = [
   {
@@ -30,8 +28,11 @@ const links: NavItem[] = [
   },
 ]
 
+const sectionIds = links.map((link) => link.href)
+
 export function Navbar() {
-  const [open, setOpen] = React.useState(false)
+  const [open, setOpen] = useState(false)
+  const activeId = useActiveSection(sectionIds)
 
   return (
     <header className="sticky top-0 z-50 h-(--header-height) bg-porcelain px-4 shadow-sm md:px-16 dark:bg-navy-azul">
@@ -60,8 +61,13 @@ export function Navbar() {
             {links.map((link, idx) => (
               <a
                 key={idx}
-                href="#"
-                className="inline-block border-b-2 border-transparent px-3 py-2 font-normal text-charcoal-light transition-colors hover:border-charcoal hover:text-charcoal dark:text-white/70 dark:hover:border-white dark:hover:text-white"
+                href={`#${link.href}`}
+                className={cn(
+                  "inline-block border-b-2 px-3 py-2 font-normal transition-colors",
+                  activeId === link.href
+                    ? "border-charcoal font-medium text-charcoal dark:border-white dark:text-white"
+                    : "border-transparent text-charcoal-light hover:border-charcoal hover:text-charcoal dark:text-white/70 dark:hover:border-white dark:hover:text-white"
+                )}
               >
                 {link.label}
               </a>
@@ -84,9 +90,14 @@ export function Navbar() {
           {links.map((link, idx) => (
             <a
               key={idx}
-              href="#"
               onClick={() => setOpen(false)}
-              className="inline-block border-b-2 border-transparent px-3 py-2 font-normal text-charcoal-light transition-colors hover:border-charcoal hover:text-charcoal dark:text-white/70 dark:hover:border-white dark:hover:text-white"
+              href={`#${link.href}`}
+              className={cn(
+                "inline-block border-b-2 px-3 py-2 font-normal transition-colors",
+                activeId === link.href
+                  ? "border-charcoal font-medium text-charcoal dark:border-white dark:text-white"
+                  : "border-transparent text-charcoal-light hover:border-charcoal hover:text-charcoal dark:text-white/70 dark:hover:border-white dark:hover:text-white"
+              )}
             >
               {link.label}
             </a>

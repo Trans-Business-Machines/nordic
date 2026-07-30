@@ -3,6 +3,10 @@ export interface PillProps {
     icon: React.ComponentType<{ className?: string }>
 }
 
+export interface NavItem {
+    href: string
+    label: string
+}
 
 export interface Property {
     id: number;
@@ -52,3 +56,4 @@ export interface AgentType {
     email: string
     imageURL: string | undefined
 }
+
