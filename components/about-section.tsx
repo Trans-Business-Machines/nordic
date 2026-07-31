@@ -5,6 +5,7 @@ import {
   BrushCleaning,
   Coffee,
   WashingMachine,
+  HeartPulse,
 } from "lucide-react"
 import { UnitCarouselImages } from "@/components/unit-carousel"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -17,7 +18,7 @@ const amenities: PillProps[] = [
   },
   {
     icon: Coffee,
-    label: "Coffe cafeteria",
+    label: "Coffee Shop",
   },
   {
     icon: SquareParking,
@@ -31,6 +32,10 @@ const amenities: PillProps[] = [
     icon: WashingMachine,
     label: "Laundry",
   },
+  {
+    icon: HeartPulse,
+    label: "Massage room",
+  },
 ]
 
 export function AboutSection() {
@@ -40,7 +45,7 @@ export function AboutSection() {
       className="bg-porcelain px-4 py-20 md:px-16 dark:bg-navy-azul"
     >
       {/*About section*/}
-      <ScrollReveal delay={150} className="grid gap-10 md:grid-cols-2">
+      <ScrollReveal delay={100} className="grid gap-10 md:grid-cols-2">
         <div>
           <p className="mb-6 font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
             overview

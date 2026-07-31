@@ -47,6 +47,10 @@
   --charcoal-light: oklch(57.236% 0.03972 229.093);
   --iron: oklch(52.212% 0.03595 227.951);
   --carbon: #141414;
+  --lipstick-red: oklch(60.754% 0.24432 20.891);
+  --crimson-red: oklch(60.818% 0.23227 24.939);
+  --princeton-orange: oklch(73.491% 0.18454 53.82);
+  --blueberry: oklch(0.55 0.18 320);
 
   --header-height: 4rem;
 }
@@ -157,6 +161,10 @@
   --color-charcoal-light: var(--charcoal-light);
   --color-iron: var(--iron);
   --color-carbon: var(--carbon);
+  --color-lipstick-red: var(--lipstick-red);
+  --color-crimson-red: var(--crimson-red);
+  --color-princeton-orange: var(--princeton-orange);
+  --color-blueberry: var(--blueberry);
 }
 
 @layer base {

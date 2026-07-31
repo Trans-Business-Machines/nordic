@@ -1,12 +1,12 @@
 import { AgentCard } from "@/components/agent-card"
-import type { AgentType } from "@/lib/types"
 import { ScrollReveal } from "@/components/scroll-reveal"
+import type { AgentType } from "@/lib/types"
 
 const agents: AgentType[] = [
   {
     name: "Lucy",
     email: "office@hewachiholdings.com",
-    phone: "+254 794 905 967",
+    phone: "+254 709 893 121",
     imageURL: undefined,
   },
 
@@ -24,7 +24,7 @@ export function ContactSection() {
       id="contact"
       className="bg-porcelain px-4 pb-20 md:px-16 dark:bg-navy-azul"
     >
-      <ScrollReveal delay={450} className="space-y-18">
+      <ScrollReveal delay={400} className="space-y-18">
         <div className="text-center">
           <h3 className="mb-2 text-xl font-semibold text-charcoal dark:text-white">
             Talk to our Booking Agents

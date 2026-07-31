@@ -1,3 +1,8 @@
+import { Bed, Bath, Users } from "lucide-react"
+import { Card, CardContent } from "@/components/ui/card"
+import Image from "next/image"
+import { Pill } from "@/components/pill"
+import type { Unit, Pricing } from "@/lib/types"
 import {
   Carousel,
   CarouselContent,
@@ -5,54 +10,12 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel"
-import { Bed, Bath, Users } from "lucide-react"
-import { Card, CardContent } from "@/components/ui/card"
-import Image from "next/image"
-import { Badge } from "@/components/ui/badge"
-import { Pill } from "@/components/pill"
-import type { Unit, UnitStatus, Pricing } from "@/lib/types"
 import {
   getDurationLabel,
   calculateTotalWithVAT,
   formatPrice,
 } from "@/lib/utils"
-
-const getStatusBadge = (status: UnitStatus) => {
-  switch (status) {
-    case "available":
-      return (
-        <Badge className="absolute top-4 left-4 z-10 border-0 bg-chart-2 text-white shadow-md hover:bg-chart-2/90">
-          Available
-        </Badge>
-      )
-    case "occupied":
-      return (
-        <Badge className="absolute top-4 left-4 z-10 border-0 bg-destructive text-white shadow-md hover:bg-destructive/90">
-          Occupied
-        </Badge>
-      )
-    case "maintenance":
-      return (
-        <Badge className="absolute top-4 left-4 z-10 border-0 bg-chart-1 text-white shadow-md hover:bg-chart-1/90">
-          Maintenance
-        </Badge>
-      )
-    case "reserved":
-      return (
-        <Badge className="absolute top-4 left-4 z-10 border-0 bg-chart-4 text-white shadow-md hover:bg-chart-4/90">
-          Reserved
-        </Badge>
-      )
-    case "booked":
-      return (
-        <Badge className="absolute top-4 left-4 z-10 border-0 bg-chart-3 text-white shadow-md hover:bg-chart-3/90">
-          Booked
-        </Badge>
-      )
-    default:
-      return null
-  }
-}
+import { UnitBadge } from "@/components/unit-badge"
 
 export function UnitCard({ unit }: { unit: Unit }) {
   const images = unit.media
@@ -72,7 +35,7 @@ export function UnitCard({ unit }: { unit: Unit }) {
                   className="object-cover"
                   loading="eager"
                 />
-                {getStatusBadge(unit.status)}
+                <UnitBadge status={unit.status} />
                 <div className="absolute inset-0 bg-linear-to-t from-black/40 to-transparent opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
               </div>
             </CarouselItem>

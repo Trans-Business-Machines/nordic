@@ -4,29 +4,8 @@ import { useState } from "react"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ThemeToggler } from "@/components/theme-toggler"
-import { cn } from "@/lib/utils"
+import { cn, links } from "@/lib/utils"
 import { useActiveSection } from "@/hooks/useActiveSection"
-import type { NavItem } from "@/lib/types"
-
-
-const links: NavItem[] = [
-  {
-    href: "home",
-    label: "Home",
-  },
-  {
-    href: "about",
-    label: "About",
-  },
-  {
-    href: "listings",
-    label: "Listings",
-  },
-  {
-    href: "contact",
-    label: "Contact",
-  },
-]
 
 const sectionIds = links.map((link) => link.href)
 

@@ -57,3 +57,9 @@ export interface AgentType {
     imageURL: string | undefined
 }
 
+export interface HouseRule {
+    icon: React.ComponentType<{ className?: string }>
+    title: string
+    description: string
+}
+

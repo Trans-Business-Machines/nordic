@@ -1,6 +1,6 @@
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
-import type { PricingDuration } from "@/lib/types"
+import type { PricingDuration, NavItem } from "@/lib/types"
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
@@ -23,6 +23,29 @@ export const imageURLS = [
   "/images/d3.jpg",
 ]
 
+export const links: NavItem[] = [
+  {
+    href: "home",
+    label: "Home",
+  },
+  {
+    href: "about",
+    label: "About",
+  },
+  {
+    href: "rules",
+    label: "House rules",
+  },
+  {
+    href: "listings",
+    label: "Listings",
+  },
+  {
+    href: "contact",
+    label: "Contact",
+  },
+]
+
 
 
 export function getDurationLabel(duration: PricingDuration | string): string {
@@ -35,7 +58,6 @@ export function getDurationLabel(duration: PricingDuration | string): string {
   return labels[duration] || duration;
 }
 
-
 export function formatPrice(price: number): string {
   return new Intl.NumberFormat("en-KE", {
     style: "currency",
@@ -44,7 +66,6 @@ export function formatPrice(price: number): string {
     maximumFractionDigits: 0,
   }).format(price);
 }
-
 
 // Calculate VAT amount
 export function calculateVAT(amount: number): number {
@@ -55,7 +76,6 @@ export function calculateVAT(amount: number): number {
 export function calculateTotalWithVAT(amount: number): number {
   return amount + calculateVAT(amount);
 }
-
 
 //  Get name intials
 export function getInitials(name: string) {

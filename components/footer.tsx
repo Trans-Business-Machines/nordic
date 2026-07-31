@@ -1,23 +1,4 @@
-import type { NavItem } from "@/lib/types"
-
-const links: NavItem[] = [
-  {
-    href: "home",
-    label: "Home",
-  },
-  {
-    href: "about",
-    label: "About",
-  },
-  {
-    href: "listings",
-    label: "Listings",
-  },
-  {
-    href: "contact",
-    label: "Contact",
-  },
-]
+import { links } from "@/lib/utils"
 
 export function Footer() {
   return (
