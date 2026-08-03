@@ -10,7 +10,7 @@ export function AgentCard({ agent }: { agent: AgentType }) {
       <CardContent className="flex items-center gap-6">
         <Avatar size="lg">
           {<AvatarImage src={agent.imageURL}/>}
-          <AvatarFallback className="text-carbon dark:text-white">
+          <AvatarFallback className="text-carbon dark:text-white font-bold">
             {getInitials(agent.name)}
           </AvatarFallback>
         </Avatar>

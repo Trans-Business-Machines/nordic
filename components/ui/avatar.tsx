@@ -17,7 +17,7 @@ function Avatar({
       data-slot="avatar"
       data-size={size}
       className={cn(
-        "group/avatar relative flex size-8 shrink-0 rounded-full select-none after:absolute after:inset-0 after:rounded-full after:border after:border-carbon/30 after:mix-blend-darken data-[size=lg]:size-16 data-[size=sm]:size-10 md:data-[size=lg]:size-22 dark:after:mix-blend-lighten",
+        "group/avatar relative flex size-8 shrink-0 rounded-full select-none after:absolute after:inset-0 after:rounded-full after:border after:border-carbon after:mix-blend-darken data-[size=lg]:size-16 data-[size=sm]:size-10 md:data-[size=lg]:size-22 dark:after:mix-blend-lighten",
         className
       )}
       {...props}

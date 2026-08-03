@@ -5,7 +5,8 @@ import {
   BrushCleaning,
   Coffee,
   WashingMachine,
-  HeartPulse,
+  WavesVertical,
+  Ham,
 } from "lucide-react"
 import { UnitCarouselImages } from "@/components/unit-carousel"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -21,8 +22,12 @@ const amenities: PillProps[] = [
     label: "Coffee Shop",
   },
   {
+    icon: Ham,
+    label: "BBQ Shop",
+  },
+  {
     icon: SquareParking,
-    label: "Parking",
+    label: "Basement Parking",
   },
   {
     icon: BrushCleaning,
@@ -33,7 +38,7 @@ const amenities: PillProps[] = [
     label: "Laundry",
   },
   {
-    icon: HeartPulse,
+    icon: WavesVertical,
     label: "Massage room",
   },
 ]
@@ -42,7 +47,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="bg-porcelain px-4 py-20 md:px-16 dark:bg-navy-azul"
+      className="bg-porcelain px-4 py-16 md:px-16 dark:bg-navy-azul"
     >
       {/*About section*/}
       <ScrollReveal delay={100} className="grid gap-10 md:grid-cols-2">
@@ -74,7 +79,7 @@ export function AboutSection() {
               ))}
             </div>
 
-            <p className="mt-7 border-l-2 border-[#546E7A] bg-charcoal/10 py-1.5 pl-4 text-sm text-charcoal-light italic dark:text-porcelain/80">
+            <p className="mt-7 border-l-2 border-[#546E7A] bg-charcoal/10 py-1.5 pl-4 text-sm text-slate-800 italic dark:text-porcelain/80">
               All apartments are premium furnished units.
             </p>
           </article>
