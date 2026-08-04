@@ -7,6 +7,7 @@ import { ListingsSection } from "@/components/listings-section"
 import { ListingsSkeleton } from "@/components/listings-skeleton"
 import { ContactSection } from "@/components/contact-section"
 import { HouseRulesSection } from "@/components/house-rules-section"
+import { LocationSection } from "@/components/maps-section"
 
 export default function LandingPage() {
   return (
@@ -16,6 +17,7 @@ export default function LandingPage() {
       <main>
         <HeroSection />
         <AboutSection />
+        <LocationSection />
         <HouseRulesSection />
         <Suspense fallback={<ListingsSkeleton />}>
           <ListingsSection />

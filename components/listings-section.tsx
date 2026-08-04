@@ -1,5 +1,6 @@
 "use client"
 
+import { useState } from "react"
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import {
   Select,
@@ -10,31 +11,13 @@ import {
 } from "@/components/ui/select"
 import { UnitCards } from "@/components/unit-cards"
 import { ScrollReveal } from "@/components/scroll-reveal"
-import { usePathname, useRouter, useSearchParams } from "next/navigation"
+import { useCurrency } from "@/hooks/useCurrency"
+import type { Currency } from "@/components/currency-provider"
 
 export function ListingsSection() {
-  const router = useRouter()
-  const pathname = usePathname()
-  const searchParams = useSearchParams()
-
-  const type = searchParams.get("type") || "all"
-  const sort = searchParams.get("sort") || ""
-
-  const updateParams = (key: "type" | "sort", value: string) => {
-    const params = new URLSearchParams(searchParams)
-    const isDefault = key === "type" ? value === "all" : value === ""
-
-    if (isDefault || sort === "default") {
-      params.delete(key)
-    } else {
-      params.set(key, value)
-    }
-
-    const query = params.toString()
-    router.replace(`${pathname}${query ? `?${query}` : ""}`, {
-      scroll: false,
-    })
-  }
+  const [type, setType] = useState("all")
+  const [sort, setSort] = useState("")
+  const { currency, setCurrency } = useCurrency()
 
   return (
     <section
@@ -42,7 +25,7 @@ export function ListingsSection() {
       className="bg-porcelain px-4 pt-4 pb-16 md:px-16 dark:bg-navy-azul"
     >
       <ScrollReveal delay={300}>
-        <article className="flex flex-col items-start gap-3 md:flex-row md:justify-between md:gap-0">
+        <article className="flex flex-col items-start gap-4 md:flex-row md:justify-between">
           <div className="space-y-2 md:space-y-4">
             <p className="font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
               Featured Listings
@@ -52,11 +35,8 @@ export function ListingsSection() {
             </h3>
           </div>
 
-          <div className="flex gap-4">
-            <Tabs
-              value={type}
-              onValueChange={(value) => updateParams("type", value)}
-            >
+          <div className="flex w-full  md:w-fit flex-col md:flex-row gap-4">
+            <Tabs value={type} onValueChange={setType}>
               <TabsList variant="line">
                 <TabsTrigger value="all">All</TabsTrigger>
                 <TabsTrigger value="1 bedroom">1 Bedroom</TabsTrigger>
@@ -64,19 +44,31 @@ export function ListingsSection() {
               </TabsList>
             </Tabs>
 
-            <Select
-              value={sort}
-              onValueChange={(value) => updateParams("sort", value)}
-            >
-              <SelectTrigger className="border-none">
-                <SelectValue placeholder="Sort by price:" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="default">Default</SelectItem>
-                <SelectItem value="price_asc">Ascending</SelectItem>
-                <SelectItem value="price_desc">Descending</SelectItem>
-              </SelectContent>
-            </Select>
+            <div className="flex w-full gap-3 items-end">
+              <Select value={sort} onValueChange={setSort}>
+                <SelectTrigger className="flex-1 border-none">
+                  <SelectValue placeholder="Sort by price:" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="default">Default</SelectItem>
+                  <SelectItem value="price_asc">Ascending</SelectItem>
+                  <SelectItem value="price_desc">Descending</SelectItem>
+                </SelectContent>
+              </Select>
+
+              <Select
+                value={currency}
+                onValueChange={(value) => setCurrency(value as Currency)}
+              >
+                <SelectTrigger className="flex-1 border-none">
+                  <SelectValue placeholder="Choose currency" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="USD">USD ($)</SelectItem>
+                  <SelectItem value="KES">KES (KSh)</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
           </div>
         </article>
 

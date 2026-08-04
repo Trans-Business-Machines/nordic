@@ -1,6 +1,6 @@
+import Image from "next/image"
 import { Bed, Bath, Users } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
-import Image from "next/image"
 import { Pill } from "@/components/pill"
 import type { Unit, Pricing } from "@/lib/types"
 import {
@@ -10,11 +10,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel"
-import {
-  getDurationLabel,
-  calculateTotalWithVAT,
-  formatPrice,
-} from "@/lib/utils"
+import { getDurationLabel } from "@/lib/utils"
+import { useCurrency } from "@/hooks/useCurrency"
 import { UnitBadge } from "@/components/unit-badge"
 
 export function UnitCard({ unit }: { unit: Unit }) {
@@ -53,13 +50,13 @@ export function UnitCard({ unit }: { unit: Unit }) {
             {unit.name}
           </h3>
 
-          <article className="grid grid-cols-2 gap-4">
+          <article className="grid grid-cols-3 gap-0">
             {unit.pricing.map((tier) => (
               <UnitPrice key={tier.duration} tier={tier} />
             ))}
           </article>
 
-          <article className="mt-2 flex flex-wrap gap-4 md:w-10/12">
+          <article className="flex flex-wrap gap-4 pt-4 md:w-10/12">
             <Pill icon={Bed} label={unit.type} />
             <Pill
               icon={Bath}
@@ -78,27 +75,25 @@ export function UnitCard({ unit }: { unit: Unit }) {
 }
 
 function UnitPrice({ tier }: { tier: Pricing }) {
-  const total = calculateTotalWithVAT(tier.price)
+  const { formatPriceWithVAT, formatDiscountedPrice } = useCurrency()
   const hasDiscount = tier.discountRate != null && tier.discountRate > 0
-  const discountedTotal =
-    tier.discountRate != null && tier.discountRate > 0
-      ? calculateTotalWithVAT(tier.price * (1 - tier.discountRate))
-      : total
 
   return (
     <div className="flex flex-col gap-0.5">
-      <span className="text-xs text-charcoal-light capitalize dark:text-white/60">
+      <span className="text-sm text-charcoal-light capitalize dark:text-white/60">
         {getDurationLabel(tier.duration)}
       </span>
 
       <div className="flex flex-wrap items-center gap-2">
         {hasDiscount && (
-          <span className="text-xs text-charcoal-light/70 line-through dark:text-white/40">
-            {formatPrice(total)}
+          <span className="text-sm text-charcoal-light/70 line-through dark:text-white/40">
+            {formatPriceWithVAT(tier.price)}
           </span>
         )}
         <span className="font-medium text-charcoal dark:text-white">
-          {formatPrice(discountedTotal)}
+          {hasDiscount
+            ? formatDiscountedPrice(tier.price, tier.discountRate!)
+            : formatPriceWithVAT(tier.price)}
         </span>
       </div>
     </div>
