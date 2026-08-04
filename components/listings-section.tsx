@@ -24,16 +24,14 @@ export function ListingsSection() {
     const params = new URLSearchParams(searchParams)
     const isDefault = key === "type" ? value === "all" : value === ""
 
-    if (isDefault) {
+    if (isDefault || sort === "default") {
       params.delete(key)
     } else {
       params.set(key, value)
     }
 
     const query = params.toString()
-    const hash = typeof window !== "undefined" ? window.location.hash : ""
-
-    router.replace(`${pathname}${query ? `?${query}` : ""}${hash}`, {
+    router.replace(`${pathname}${query ? `?${query}` : ""}`, {
       scroll: false,
     })
   }
