@@ -34,7 +34,7 @@ export function ListingsSection() {
     const hash = typeof window !== "undefined" ? window.location.hash : ""
 
     router.replace(`${pathname}${query ? `?${query}` : ""}${hash}`, {
-      scroll: true,
+      scroll: false,
     })
   }
 

@@ -52,19 +52,24 @@ export function AboutSection() {
       {/*About section*/}
       <ScrollReveal delay={100} className="grid gap-10 md:grid-cols-2">
         <div>
-          <p className="mb-6 font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
+          <p className="font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
             overview
           </p>
 
-          <article className="mb-12 space-y-6">
+          <article className="mt-3 mb-12 space-y-6">
             <h3 className="text-xl font-bold text-charcoal dark:text-white">
               Modern Living at Karen Road
             </h3>
 
-            <p className="w-4/5 max-w-md text-base text-charcoal-light dark:text-white">
-              The Nordic Loft Apartments are located at Karen Rd. Our residence
-              offers a blend of luxury and comfort with fully furnished
-              apartments designed for the modern professional.
+            <p className="w-4/5 max-w-lg text-base text-charcoal-light dark:text-white">
+              The Nordic Loft sits in Karen one of Nairobi&apos;s most sought
+              after neighborhoods, known for its tree lined roads, proximity to
+              the Ngong Hills, and a pace of life that lets you think.
+            </p>
+            <p className="w-4/5 max-w-lg text-base text-charcoal-light dark:text-white">
+              Our apartments pair that environment with bold, modern interiors:
+              fully furnished, thoughtfully designed, and ready from day one. No
+              settling in. No furniture shopping. Just walk in and start living
             </p>
           </article>
 
@@ -73,7 +78,7 @@ export function AboutSection() {
               Included amenities
             </p>
 
-            <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:w-9/12">
+            <div className="flex flex-wrap gap-3 md:w-9/12">
               {amenities.map((amenity, idx) => (
                 <Pill key={idx} icon={amenity.icon} label={amenity.label} />
               ))}
