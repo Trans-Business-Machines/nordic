@@ -1,6 +1,6 @@
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
-import type { PricingDuration, NavItem } from "@/lib/types"
+import type { PricingDuration, NavItem, AttractionCardProps } from "@/lib/types"
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
@@ -44,8 +44,40 @@ export const links: NavItem[] = [
     href: "contact",
     label: "Contact",
   },
+  {
+    href: "local-attractions",
+    label: "Local Attractions",
+  }
 ]
 
+
+export const attractions: AttractionCardProps[] = [
+  {
+    image: "/images/giraffe_center.png",
+    name: "GIRAFFE CENTRE",
+    description: "Feed endangered Rothschild giraffes by hand from a unique elevated viewing platform."
+  },
+  {
+    image: "/images/karen_blixen.png",
+    name: "KAREN BLIXEN MUSEUM",
+    description: "Tour the beautifully preserved 20th-century farmhouse featured in the famous memoir Out of Africa."
+  },
+  {
+    image: "/images/Oloolua_nature__trail.png",
+    name: "OLOOLUA NATURE TRAIL",
+    description: "Hike through a serene indigenous forest featuring hidden caves, a waterfall, and peaceful walking pathways."
+  },
+  {
+    image: "/images/karen_country_club_2.png",
+    name: "KAREN COUNTRY CLUB",
+    description: "A premier, family-oriented private club founded in 1937, famous for its rich colonial heritage, 18-hole golf course and hospitality amenities."
+  },
+  {
+    image: "/images/the_hub_karen.png",
+    name: "THE HUB KAREN",
+    description: "A massive mall and entertainment centre that hosts both international and local retailers, has over 85 stores and is known for shopping, dining, and a relaxed atmosphere."
+  },
+]
 
 
 export function getDurationLabel(duration: PricingDuration | string): string {

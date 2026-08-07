@@ -12,7 +12,7 @@ import {
 import { UnitCards } from "@/components/unit-cards"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { useCurrency } from "@/hooks/useCurrency"
-import type { Currency } from "@/components/currency-provider"
+import type { Currency } from "@/components/providers/currency-provider"
 
 export function ListingsSection() {
   const [type, setType] = useState("all")

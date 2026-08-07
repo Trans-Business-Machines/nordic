@@ -1,5 +1,5 @@
 import useSWR from "swr"
-import { useCurrencyContext } from "@/components/currency-provider"
+import { useCurrencyContext } from "@/components/providers/currency-provider"
 
 interface ExchangeRateResponse {
   result: string

@@ -63,3 +63,9 @@ export interface HouseRule {
     description: string
 }
 
+export interface AttractionCardProps {
+    image: string,
+    name: string,
+    description: string
+}
+

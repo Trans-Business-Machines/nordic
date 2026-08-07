@@ -46,6 +46,9 @@ export function Footer() {
             <ul className="mt-2 flex list-none flex-col text-sm">
               <li className="inline-flex py-2 text-white/70">Restaurant</li>
               <li className="inline-flex py-2 text-white/70">Laundry</li>
+              <li className="inline-flex py-2 text-white/70">BBQ shop</li>
+              <li className="inline-flex py-2 text-white/70">Massage room</li>
+              <li className="inline-flex py-2 text-white/70">Meeting room</li>
             </ul>
           </div>
         </article>

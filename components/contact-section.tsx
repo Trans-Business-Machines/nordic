@@ -22,7 +22,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="bg-porcelain px-4 pt-4 pb-16 md:px-16 dark:bg-navy-azul"
+      className="bg-porcelain px-4 pt-4 pb-16 md:px-16 md:pt-10 dark:bg-navy-azul"
     >
       <ScrollReveal delay={400} className="space-y-18">
         <div className="text-center">

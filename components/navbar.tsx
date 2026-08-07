@@ -14,7 +14,11 @@ export function Navbar() {
   const activeId = useActiveSection(sectionIds)
 
   return (
-    <header className="sticky top-0 z-50 h-(--header-height) bg-porcelain px-4 shadow-sm md:px-16 dark:bg-navy-azul">
+    <header
+      className={cn(
+        "sticky top-0 z-50 h-(--header-height) bg-porcelain px-4 shadow-sm transition-colors duration-300 md:px-16 dark:bg-navy-azul"
+      )}
+    >
       <div className="flex h-full items-center justify-between">
         <div>
           <p className="text-base font-bold text-navy-azul uppercase dark:text-white">

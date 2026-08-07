@@ -7,6 +7,7 @@ import {
   WashingMachine,
   WavesVertical,
   Ham,
+  Presentation,
 } from "lucide-react"
 import { UnitCarouselImages } from "@/components/unit-carousel"
 import { ScrollReveal } from "@/components/scroll-reveal"
@@ -28,6 +29,10 @@ const amenities: PillProps[] = [
   {
     icon: SquareParking,
     label: "Basement Parking",
+  },
+  {
+    icon: Presentation,
+    label: "Meeting Room",
   },
   {
     icon: BrushCleaning,
@@ -62,14 +67,20 @@ export function AboutSection() {
             </h3>
 
             <p className="w-4/5 max-w-lg text-base text-charcoal-light dark:text-white">
-              The Nordic Loft sits in Karen one of Nairobi&apos;s most sought
-              after neighborhoods, known for its tree lined roads, proximity to
-              the Ngong Hills, and a pace of life that lets you think.
+              The Nordic Loft sits in Karen, one of Nairobi&apos;s most
+              sought-after neighborhoods known for its tree-lined roads,
+              shopping malls and an array of world-class restaurants. Home to
+              expats and high-income Kenyans, Karen is an affluent suburban
+              neighborhood located 15KMs southwest of Nairobi&apos;s CBD and
+              developed on farmland owned by Danish author Karen Blixen, who
+              wrote the colonial memoir “Out of Africa.”
             </p>
             <p className="w-4/5 max-w-lg text-base text-charcoal-light dark:text-white">
-              Our apartments pair that environment with bold, modern interiors:
-              fully furnished, thoughtfully designed, and ready from day one. No
-              settling in. No furniture shopping. Just walk in and start living
+              By pairing the lush, peaceful environment of Karen, we created an
+              exceptional space with a sleek, minimalist aesthetic and
+              all-inclusive building amenities. The Nordic Loft is designed for
+              modern professionals, expatriates, and digital nomads who love the
+              area but want hassle-free, contemporary living.
             </p>
           </article>
 

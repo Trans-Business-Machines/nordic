@@ -14,6 +14,7 @@ const CurrencyContext = createContext<CurrencyContextValue | null>(null)
 const STORAGE_KEY = "preferred-currency"
 
 export function CurrencyProvider({ children }: { children: React.ReactNode }) {
+  
   const [currency, setCurrencyState] = useState<Currency>(() => {
     if (typeof window === "undefined") return "USD"
     const stored = localStorage.getItem(STORAGE_KEY)

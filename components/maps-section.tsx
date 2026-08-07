@@ -6,7 +6,7 @@ export function LocationSection() {
       id="location"
       className="bg-porcelain px-4 pt-4 pb-16 md:px-16 dark:bg-navy-azul"
     >
-      <ScrollReveal delay={150}>
+      <ScrollReveal delay={170}>
         <p className="mb-6 font-inter text-sm font-medium tracking-wider text-iron uppercase dark:text-white">
           Location
         </p>

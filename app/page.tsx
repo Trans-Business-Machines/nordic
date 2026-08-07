@@ -8,6 +8,7 @@ import { ListingsSkeleton } from "@/components/listings-skeleton"
 import { ContactSection } from "@/components/contact-section"
 import { HouseRulesSection } from "@/components/house-rules-section"
 import { LocationSection } from "@/components/maps-section"
+import { AttractionsSection } from "@/components/attractions-section"
 
 export default function LandingPage() {
   return (
@@ -23,6 +24,7 @@ export default function LandingPage() {
           <ListingsSection />
         </Suspense>
         <ContactSection />
+        <AttractionsSection />
       </main>
 
       <Footer />

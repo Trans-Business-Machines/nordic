@@ -13,7 +13,8 @@ const nextConfig: NextConfig = {
                 hostname: "oaqyfotwczgnsrgvouph.supabase.co",
                 pathname: "/storage/v1/object/public/**"
             }
-        ]
+        ],
+        unoptimized: true
     }
 
 }
