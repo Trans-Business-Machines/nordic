@@ -4,9 +4,9 @@ import type { AgentType } from "@/lib/types"
 
 const agents: AgentType[] = [
   {
-    name: "Lucy",
+    name: "Office",
     email: "office@hewachiholdings.com",
-    phone: "+254 709 893 121",
+    phone: "+254 208 000 709",
     imageURL: undefined,
   },
 

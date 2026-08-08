@@ -1,4 +1,5 @@
 import { links } from "@/lib/utils"
+import { Phone, Mail, MapPin } from "lucide-react"
 
 export function Footer() {
   return (
@@ -12,10 +13,22 @@ export function Footer() {
             The nordic loft
           </p>
 
-          <p className="max-w-sm text-md text-white/70">
-            Premium Scandinavian living and fully furnished modern appartments
-            at Karen Road.
-          </p>
+          <div className="space-y-5 text-sm text-white/70 dark:text-white">
+            <div className="flex items-center gap-4">
+              <Phone className="size-4 text-white/70" />
+              <span>Office Number: 020 8000708</span>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <Mail className="size-4 text-white/70" />
+              <span>Email: office@hewachiholdings.com</span>
+            </div>
+
+            <div className="flex items-center gap-4">
+              <MapPin className="size-4 text-white/70" />
+              <span>Address: P.O. Box 10069 - 00100 Nairobi, Kenya</span>
+            </div>
+          </div>
         </article>
 
         <article className="flex flex-col gap-4 md:w-1/5 md:flex-row md:justify-between md:gap-0">

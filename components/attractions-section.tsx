@@ -14,7 +14,7 @@ export function AttractionsSection() {
             Explore the Best of Karen
           </p>
           <h3 className="text-xl font-bold text-charcoal dark:text-white">
-            Famous Karen Attractions include
+            Famous Karen Attractions
           </h3>
         </div>
 

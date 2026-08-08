@@ -55,27 +55,32 @@ export const attractions: AttractionCardProps[] = [
   {
     image: "/images/giraffe_center.png",
     name: "GIRAFFE CENTRE",
-    description: "Feed endangered Rothschild giraffes by hand from a unique elevated viewing platform."
+    description: "Feed endangered Rothschild giraffes by hand from a unique elevated viewing platform.",
+    googleMapsURL: "https://maps.app.goo.gl/sjD73md2JLAWE5fE8"
   },
   {
     image: "/images/karen_blixen.png",
     name: "KAREN BLIXEN MUSEUM",
-    description: "Tour the beautifully preserved 20th-century farmhouse featured in the famous memoir Out of Africa."
+    description: "Tour the beautifully preserved 20th-century farmhouse featured in the famous memoir Out of Africa.",
+    googleMapsURL: "https://maps.app.goo.gl/pWc11Q5SqM6isVAP6"
   },
   {
     image: "/images/Oloolua_nature__trail.png",
     name: "OLOOLUA NATURE TRAIL",
-    description: "Hike through a serene indigenous forest featuring hidden caves, a waterfall, and peaceful walking pathways."
+    description: "Hike through a serene indigenous forest featuring hidden caves, a waterfall, and peaceful walking pathways.",
+    googleMapsURL: "https://maps.app.goo.gl/eeKGVykq5PmoTtmg7"
   },
   {
     image: "/images/karen_country_club_2.png",
     name: "KAREN COUNTRY CLUB",
-    description: "A premier, family-oriented private club founded in 1937, famous for its rich colonial heritage, 18-hole golf course and hospitality amenities."
+    description: "A premier, family-oriented private club founded in 1937, famous for its rich colonial heritage, 18-hole golf course and hospitality amenities.",
+    googleMapsURL: "https://maps.app.goo.gl/PEhMBTCjgd5zwwW78"
   },
   {
     image: "/images/the_hub_karen.png",
     name: "THE HUB KAREN",
-    description: "A massive mall and entertainment centre that hosts both international and local retailers, has over 85 stores and is known for shopping, dining, and a relaxed atmosphere."
+    description: "A massive mall and entertainment centre that hosts both international and local retailers, has over 85 stores and is known for shopping, dining, and a relaxed atmosphere.",
+    googleMapsURL: "https://maps.app.goo.gl/VkuwE9PctSTxKTFb7"
   },
 ]
 

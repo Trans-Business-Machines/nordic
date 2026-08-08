@@ -63,7 +63,7 @@ export function AboutSection() {
 
           <article className="mt-3 mb-12 space-y-6">
             <h3 className="text-xl font-bold text-charcoal dark:text-white">
-              Modern Living at Karen Road
+              Modern Living in Karen Road, Karen
             </h3>
 
             <p className="w-4/5 max-w-lg text-base text-charcoal-light dark:text-white">

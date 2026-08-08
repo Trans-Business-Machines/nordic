@@ -6,7 +6,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative isolate flex h-[calc(100dvh-var(--header-height))] items-center overflow-hidden"
+      className="relative isolate flex h-[calc(95dvh-var(--header-height))] items-center overflow-hidden"
     >
       <HeroBackground />
       <div className="absolute inset-0 bg-black/60" />
@@ -25,9 +25,9 @@ export function HeroSection() {
             </p>
             <a
               href="#listings"
-              className="group inline-flex w-52 items-center justify-center rounded-md bg-azul py-3 text-porcelain hover:bg-primary"
+              className="group gap-1 inline-flex w-52 items-center justify-center rounded-md bg-azul py-3 text-porcelain hover:bg-primary"
             >
-              <span className="text-md">View Listings</span>
+              <span className="text-md text-white">View Listings</span>
               <ArrowRight className="size-4 text-white group-hover:-rotate-45" />
             </a>
           </div>

@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card"
 import type { AttractionCardProps } from "@/lib/types"
+import { MapPin } from "lucide-react"
 import Image from "next/image"
 
 export function AttractionCard({ details }: { details: AttractionCardProps }) {
@@ -22,6 +23,17 @@ export function AttractionCard({ details }: { details: AttractionCardProps }) {
         <p className="text-sm leading-relaxed text-charcoal-light dark:text-white/70">
           {details.description}
         </p>
+
+        <a
+          href={details.googleMapsURL}
+          className="group mt-4 inline-flex gap-2 text-sm text-charcoal-light hover:text-carbon dark:text-white/70 dark:hover:text-white"
+          target="_blank"
+        >
+          <MapPin className="size-4 text-charcoal-light group-hover:text-carbon group-hover:underline dark:text-white/70 dark:group-hover:text-white" />
+          <span className="group-hover:underline group-hover:underline-offset-3">
+            View on google maps
+          </span>
+        </a>
       </CardContent>
     </Card>
   )

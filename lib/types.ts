@@ -67,5 +67,6 @@ export interface AttractionCardProps {
     image: string,
     name: string,
     description: string
+    googleMapsURL: string
 }
 
