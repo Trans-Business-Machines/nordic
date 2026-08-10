@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils"
 import useSWR from "swr"
 
 const VIDEO_URL =
-  "https://opuhipthtvmieutlayfv.supabase.co/storage/v1/object/public/media/prop_videos/hero_video.mp4"
+  "https://opuhipthtvmieutlayfv.supabase.co/storage/v1/object/public/media/prop_videos/main_video.mp4"
 const FALLBACK_IMAGE = "/images/hero.png"
 
 async function checkVideoAvailable(url: string) {
