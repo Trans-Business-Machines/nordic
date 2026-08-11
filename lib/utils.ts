@@ -82,6 +82,12 @@ export const attractions: AttractionCardProps[] = [
     description: "A massive mall and entertainment centre that hosts both international and local retailers, has over 85 stores and is known for shopping, dining, and a relaxed atmosphere.",
     googleMapsURL: "https://maps.app.goo.gl/VkuwE9PctSTxKTFb7"
   },
+  {
+    image: "/images/nairobi_park.png",
+    name: "NAIROBI NATIONAL PARK",
+    description: "Kenya's oldest national park and the only protected wildlife reserve in the world located right next to a capital city's skyline.",
+    googleMapsURL: "https://maps.app.goo.gl/iffwA4HNDTpgduc76"
+  }
 ]
 
 
