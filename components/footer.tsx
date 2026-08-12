@@ -16,7 +16,7 @@ export function Footer() {
           <div className="space-y-5 text-sm text-white/70 dark:text-white">
             <div className="flex items-center gap-4">
               <Phone className="size-4 text-white/70" />
-              <span>Office Number: 020 8000708</span>
+              <span>Office Number: 020 8000 709</span>
             </div>
 
             <div className="flex items-center gap-4">
