@@ -6,8 +6,6 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export const KENYA_VAT_RATE = Number(process.env.NEXT_PUBLIC_VAT_RATE ?? 0.16)
-
 export const imageURLS = [
   "/images/hero.png",
   "/images/b2.jpg",
@@ -108,16 +106,6 @@ export function formatPrice(price: number): string {
     minimumFractionDigits: 0,
     maximumFractionDigits: 0,
   }).format(price);
-}
-
-// Calculate VAT amount
-export function calculateVAT(amount: number): number {
-  return Math.round(amount * KENYA_VAT_RATE);
-}
-
-// Calculate total including VAT
-export function calculateTotalWithVAT(amount: number): number {
-  return amount + calculateVAT(amount);
 }
 
 //  Get name intials

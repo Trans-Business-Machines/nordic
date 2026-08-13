@@ -38,8 +38,8 @@ This is a **single route** app (`app/page.tsx`) composed of stacked full-width `
 ### Currency & pricing
 
 - `components/providers/currency-provider.tsx` holds the selected `Currency` ("USD" | "KES") in React context, persisted to `localStorage` under `preferred-currency`.
-- `hooks/useCurrency.ts` fetches live exchange rates from `https://open.er-api.com/v6/latest/KES` via SWR (1hr dedupe), and exposes `formatPrice` / `formatPriceWithVAT` / `formatDiscountedPrice` helpers that apply VAT (`NEXT_PUBLIC_VAT_RATE`, default 0.16) and convert from the API's base currency KES.
-- Prefer these hook-provided formatters over the static `formatPrice`/`calculateVAT` helpers in `lib/utils.ts` when currency-awareness is needed; the `lib/utils.ts` versions are KES-only.
+- `hooks/useCurrency.ts` converts prices between KES (the API's base currency) and USD using a fixed rate from `NEXT_PUBLIC_USD_TO_KES_RATE` (default 130) — no live exchange rate lookups. It exposes `formatPrice` / `formatDiscountedPrice` helpers; prices from the API are displayed as-is, with no VAT applied (VAT is calculated upstream by the backend, not this app).
+- Prefer these hook-provided formatters over the static `formatPrice` helper in `lib/utils.ts` when currency-awareness is needed; the `lib/utils.ts` version is KES-only.
 
 ### Providers
 

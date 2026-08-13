@@ -75,7 +75,7 @@ export function UnitCard({ unit }: { unit: Unit }) {
 }
 
 function UnitPrice({ tier }: { tier: Pricing }) {
-  const { formatPriceWithVAT, formatDiscountedPrice } = useCurrency()
+  const { formatPrice, formatDiscountedPrice } = useCurrency()
   const hasDiscount = tier.discountRate != null && tier.discountRate > 0
 
   return (
@@ -87,13 +87,13 @@ function UnitPrice({ tier }: { tier: Pricing }) {
       <div className="flex flex-wrap items-center gap-2">
         {hasDiscount && (
           <span className="text-sm text-charcoal-light/70 line-through dark:text-white/40">
-            {formatPriceWithVAT(tier.price)}
+            {formatPrice(tier.price)}
           </span>
         )}
         <span className="font-medium text-charcoal dark:text-white">
           {hasDiscount
             ? formatDiscountedPrice(tier.price, tier.discountRate!)
-            : formatPriceWithVAT(tier.price)}
+            : formatPrice(tier.price)}
         </span>
       </div>
     </div>
