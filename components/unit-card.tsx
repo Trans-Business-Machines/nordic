@@ -67,6 +67,9 @@ export function UnitCard({ unit }: { unit: Unit }) {
               }
             />
             <Pill icon={Users} label={`${unit.maxGuests} people`} />
+            {unit.bedrooms === 1 && (
+              <Pill icon={Bath} label="1 guest bathroom" />
+            )}
           </article>
         </div>
       </CardContent>
