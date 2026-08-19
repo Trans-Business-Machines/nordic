@@ -56,7 +56,7 @@ export function UnitCard({ unit }: { unit: Unit }) {
             ))}
           </article>
 
-          <article className="flex flex-wrap gap-4 pt-4 md:w-10/12">
+          <article className="flex flex-wrap gap-4 pt-4 md:w-12/12">
             <Pill icon={Bed} label={unit.type} />
             <Pill
               icon={Bath}
