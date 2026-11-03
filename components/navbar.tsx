@@ -1,13 +1,28 @@
 "use client"
 
 import { useState } from "react"
+import Image from "next/image"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ThemeToggler } from "@/components/theme-toggler"
-import { cn, links } from "@/lib/utils"
+import { cn, links, whatsappURL } from "@/lib/utils"
 import { useActiveSection } from "@/hooks/useActiveSection"
 
 const sectionIds = links.map((link) => link.href)
+
+function WhatsappButton() {
+  return (
+    <a
+      href={whatsappURL}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with us on WhatsApp"
+      className="inline-flex shrink-0 items-center justify-center transition-transform hover:scale-110"
+    >
+      <Image src="/images/whatsapp.png" alt="" width={28} height={28} />
+    </a>
+  )
+}
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
@@ -22,18 +37,22 @@ export function Navbar() {
           </p>
         </div>
 
-        <Button
-          aria-label={open ? "Close menu" : "Open menu"}
-          aria-expanded={open}
-          onClick={() => setOpen((prev) => !prev)}
-          className="flex cursor-pointer items-center justify-center bg-transparent hover:bg-transparent focus:bg-transparent md:hidden"
-        >
-          {open ? (
-            <X className="size-5 text-navy-azul dark:text-white" />
-          ) : (
-            <Menu className="size-5 text-navy-azul dark:text-white" />
-          )}
-        </Button>
+        <div className="flex items-center gap-2 md:hidden">
+          <WhatsappButton />
+
+          <Button
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            onClick={() => setOpen((prev) => !prev)}
+            className="flex cursor-pointer items-center justify-center bg-transparent hover:bg-transparent focus:bg-transparent"
+          >
+            {open ? (
+              <X className="size-5 text-navy-azul dark:text-white" />
+            ) : (
+              <Menu className="size-5 text-navy-azul dark:text-white" />
+            )}
+          </Button>
+        </div>
 
         <div className="hidden md:flex md:items-center md:gap-6">
           <div className="flex gap-2 first:text-red-700">
@@ -54,6 +73,8 @@ export function Navbar() {
           </div>
 
           <ThemeToggler />
+
+          <WhatsappButton />
         </div>
       </div>
 

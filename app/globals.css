@@ -51,6 +51,7 @@
   --crimson-red: oklch(60.818% 0.23227 24.939);
   --princeton-orange: oklch(73.491% 0.18454 53.82);
   --blueberry: oklch(0.55 0.18 320);
+  --whatsapp: #25d366;
 
   --header-height: 4rem;
 }
@@ -165,6 +166,7 @@
   --color-crimson-red: var(--crimson-red);
   --color-princeton-orange: var(--princeton-orange);
   --color-blueberry: var(--blueberry);
+  --color-whatsapp: var(--whatsapp);
 }
 
 @layer base {

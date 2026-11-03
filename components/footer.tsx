@@ -1,4 +1,5 @@
-import { links } from "@/lib/utils"
+import Image from "next/image"
+import { links, whatsappURL } from "@/lib/utils"
 import { Phone, Mail, MapPin } from "lucide-react"
 
 export function Footer() {
@@ -29,6 +30,16 @@ export function Footer() {
               <span>Address: P.O. Box 10069 - 00100 Nairobi, Kenya</span>
             </div>
           </div>
+
+          <a
+            href={whatsappURL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 rounded-full border border-white/40 py-2 pr-5 pl-2 text-sm font-medium text-white transition-colors hover:border-white hover:bg-white/10"
+          >
+            <Image src="/images/whatsapp.png" alt="" width={28} height={28} />
+            <span>WhatsApp us</span>
+          </a>
         </article>
 
         <article className="flex flex-col gap-4 md:w-1/5 md:flex-row md:justify-between md:gap-0">
