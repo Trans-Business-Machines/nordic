@@ -9,6 +9,7 @@ import { ContactSection } from "@/components/contact-section"
 import { HouseRulesSection } from "@/components/house-rules-section"
 import { LocationSection } from "@/components/maps-section"
 import { AttractionsSection } from "@/components/attractions-section"
+import { WhatsappFloatingButton } from "@/components/whatsapp-floating-button"
 
 export default function LandingPage() {
   return (
@@ -28,6 +29,7 @@ export default function LandingPage() {
       </main>
 
       <Footer />
+      <WhatsappFloatingButton />
     </section>
   )
 }

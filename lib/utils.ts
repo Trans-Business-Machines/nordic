@@ -22,7 +22,6 @@ export const imageURLS = [
 ]
 
 // WhatsApp business number, pre-filled with a generic enquiry message
-export const whatsappNumber = "0740 199 330"
 export const whatsappURL = `https://wa.me/254740199330?text=${encodeURIComponent(
   "Hello, I would like to inquire about booking a room at The Nordic Loft."
 )}`

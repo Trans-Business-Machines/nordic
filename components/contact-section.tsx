@@ -1,6 +1,5 @@
 import { AgentCard } from "@/components/agent-card"
 import { ScrollReveal } from "@/components/scroll-reveal"
-import { WhatsappCTA } from "@/components/whatsapp-cta"
 import type { AgentType } from "@/lib/types"
 
 const agents: AgentType[] = [
@@ -15,6 +14,13 @@ const agents: AgentType[] = [
     name: "Mary",
     email: "mary.mukabi2014@gmail.com",
     phone: "+254 711 810 573",
+    imageURL: undefined,
+  },
+
+  {
+    name: "Director",
+    email: "director@hewachiholdings.com",
+    phone: "+254 740 199 330 (WhatsApp)",
     imageURL: undefined,
   },
 ]
@@ -36,14 +42,10 @@ export function ContactSection() {
           </p>
         </div>
 
-        <div className="space-y-4 md:space-y-10">
-          <WhatsappCTA />
-
-          <div className="grid gap-4 md:grid-cols-2 md:gap-10">
-            {agents.map((agent, index) => (
-              <AgentCard key={index} agent={agent} />
-            ))}
-          </div>
+        <div className="grid gap-4 md:gap-10 lg:grid-cols-2 min-[85rem]:grid-cols-3">
+          {agents.map((agent, index) => (
+            <AgentCard key={index} agent={agent} />
+          ))}
         </div>
       </ScrollReveal>
     </section>
