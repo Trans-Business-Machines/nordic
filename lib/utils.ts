@@ -37,7 +37,7 @@ export const links: NavItem[] = [
   },
   {
     href: "rules",
-    label: "House rules",
+    label: "House Rules",
   },
   {
     href: "listings",
