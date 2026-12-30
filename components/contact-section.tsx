@@ -11,13 +11,6 @@ const agents: AgentType[] = [
   },
 
   {
-    name: "Mary",
-    email: "mary.mukabi2014@gmail.com",
-    phone: "+254 711 810 573",
-    imageURL: undefined,
-  },
-
-  {
     name: "Director",
     email: "director@hewachiholdings.com",
     phone: "+254 740 199 330 (WhatsApp)",
@@ -42,7 +35,7 @@ export function ContactSection() {
           </p>
         </div>
 
-        <div className="grid gap-4 md:gap-10 lg:grid-cols-2 min-[85rem]:grid-cols-3">
+        <div className="grid gap-4 md:gap-10 lg:grid-cols-2">
           {agents.map((agent, index) => (
             <AgentCard key={index} agent={agent} />
           ))}
